@@ -579,5 +579,53 @@
     "paperDate": "2026-11-24",
     "releaseDate": "2026-11-24",
     "checkedAt": "2026-11-25"
+  },
+  {
+    "title": "BAILA",
+    "issue": "2027年1月号",
+    "service": "dmag",
+    "status": "yes",
+    "pages": "unknown",
+    "paperDate": "2026-11-28",
+    "releaseDate": "2026-11-28",
+    "checkedAt": "2026-11-29",
+    "source": "https://dmagazine.docomo.ne.jp/item/5ea6bc0835a4cd5be2cae6054d00a6e781eca0b2f7c97afa3bdf68279191911d/1000/",
+    "memo": "公式号別ページで11/28配信開始、2027/02/27終了を確認。公式目次にKEY TO LITの明示なし。非収録とは断定しない。 紙版の特別版との同一性は未確認。"
+  },
+  {
+    "title": "Oggi",
+    "issue": "2027年1月号",
+    "service": "dmag",
+    "status": "yes",
+    "pages": "unknown",
+    "paperDate": "2026-11-28",
+    "releaseDate": "2026-11-28",
+    "checkedAt": "2026-11-29",
+    "source": "https://dmagazine.docomo.ne.jp/item/8b2bdad86340b69edfe839ea4916839f5c63c437e290f73f5c6bfcef7fa89abf/1000/",
+    "memo": "公式号別ページで11/28配信開始、2027/02/26終了を確認。公式目次にKEY TO LIT特集あり。全ページの収録範囲は未確認。 紙版の特別版との同一性は未確認。"
+  },
+  {
+    "title": "BAILA",
+    "issue": "2027年1月号",
+    "service": "rakuten",
+    "status": "yes",
+    "pages": "unknown",
+    "paperDate": "2026-11-28",
+    "releaseDate": "2026-11-28",
+    "checkedAt": "2026-11-29",
+    "source": "https://magazine.rakuten.co.jp/issue/F5C1740D02D889E34E4C42FA52D86243/",
+    "memo": "公式号別ページで11/28配信開始、2027/02/27 23:30終了を確認。KEY TO LIT掲載ページは未確認。 紙版の特別版との同一性は未確認。"
+  },
+  {
+    "title": "Oggi",
+    "issue": "2027年1月号",
+    "service": "rakuten",
+    "status": "yes",
+    "pages": "unknown",
+    "paperDate": "2026-11-28",
+    "releaseDate": "2026-11-28",
+    "checkedAt": "2026-11-29",
+    "source": "https://magazine.rakuten.co.jp/biz/issue/BD39B777B892F8C66807FE2485170142/",
+    "memo": "公式号別ページで11/28配信開始、2027/02/26 23:30終了を確認。KEY TO LIT掲載ページは未確認。 紙版の特別版との同一性は未確認。"
   }
 ]
