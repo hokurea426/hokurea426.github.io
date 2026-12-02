@@ -799,15 +799,18 @@
     "publicVisible": true
   },
   {
-    "types": [],
-    "interviewStatus": "unknown",
+    "types": [
+      "interview",
+      "photo"
+    ],
+    "interviewStatus": "confirmed",
     "featureStatus": "confirmed",
-    "bonusText": "KEY TO LIT表紙。特集内容・関連付録の詳細は確認中。価格も未確認。",
-    "pages": null,
+    "bonusText": "KEY TO LIT引き出しピンナップ付き",
+    "pages": 12,
     "digital": "unknown",
     "digitalNote": "電子版の配信・掲載ページは未確認",
-    "summary": "詳しくは情報元をご確認ください。",
-    "details": "",
+    "summary": "KEY TO LIT表紙・引き出しピンナップ付き12P大特集。「KEY TO LITがもし会社の同僚だったら」をテーマに社会人スタイルで撮影。ソロインタビュー、楽曲のおすすめポイント、結成後のエピソードも掲載。",
+    "details": "2026年12月2日提供の告知画像に基づく追記。佐々木大光は療養中のため4人での掲載。価格・電子版の配信および収録範囲は未確認。追加情報の出典：https://x.com/info_Johnnys",
     "shop": "https://www.andgirl.jp/information",
     "id": "andgirl-2027winter-extra",
     "name": "andGIRL",
@@ -818,12 +821,11 @@
       "岩﨑大昇",
       "井上瑞稀",
       "中村嶺亜",
-      "猪狩蒼弥",
-      "佐々木大光"
+      "猪狩蒼弥"
     ],
     "cover": "front",
     "price": null,
-    "bonus": null,
+    "bonus": true,
     "source": "https://www.andgirl.jp/information",
     "publicVisible": true
   },
