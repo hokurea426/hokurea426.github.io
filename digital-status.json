@@ -640,5 +640,18 @@
     "checkedAt": "2026-12-03",
     "source": "https://magazine.rakuten.co.jp/issue/075F3F228AE4C0FB0D6CE41D8F4E27B6/",
     "memo": "公式号別ページで12/1配信開始、2027/02/28 23:30終了を確認。中村嶺亜の掲載ページ収録は未確認。"
+  },
+  {
+    "magazineId": "story-202701",
+    "title": "STORY",
+    "issue": "2027年1月号",
+    "service": "dmag",
+    "status": "yes",
+    "pages": "unknown",
+    "paperDate": "2026-12-01",
+    "releaseDate": "2026-12-01",
+    "checkedAt": "2026-12-04",
+    "source": "https://dmagazine.docomo.ne.jp/item/ca6736cf03d18cfc8c6c682f9d56438f030ecdf37bab7a75e3bd5bb70e9a73e3/1000/",
+    "memo": "公式号別ページで12/1配信開始、公式記事ページで2027/02/28終了を確認。中村嶺亜の掲載ページ収録は未確認。"
   }
 ]
