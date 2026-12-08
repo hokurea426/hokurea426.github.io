@@ -653,5 +653,31 @@
     "checkedAt": "2026-12-04",
     "source": "https://dmagazine.docomo.ne.jp/item/ca6736cf03d18cfc8c6c682f9d56438f030ecdf37bab7a75e3bd5bb70e9a73e3/1000/",
     "memo": "公式号別ページで12/1配信開始、公式記事ページで2027/02/28終了を確認。中村嶺亜の掲載ページ収録は未確認。"
+  },
+  {
+    "magazineId": "andgirl-2027winter-extra",
+    "title": "andGIRL",
+    "issue": "2027年冬号",
+    "service": "dmag",
+    "status": "yes",
+    "pages": "no",
+    "paperDate": "2026-12-07",
+    "releaseDate": "2026-12-07",
+    "checkedAt": "2026-12-09",
+    "source": "https://dmagazine.docomo.ne.jp/item/c922c60fcf8ff93a31fe59704125246e57196ddd582fd88a8b86499f31a64b04/1000/",
+    "memo": "公式号別ページで12/7配信開始、2027/12/06終了を確認。配信版は谷まりあ表紙の通常版で、KEY TO LITの同僚企画は非掲載と公式に明記。特別版自体の配信を確認したものではない。"
+  },
+  {
+    "magazineId": "andgirl-2027winter-extra",
+    "title": "andGIRL",
+    "issue": "2027年冬号",
+    "service": "rakuten",
+    "status": "yes",
+    "pages": "no",
+    "paperDate": "2026-12-07",
+    "releaseDate": "2026-12-07",
+    "checkedAt": "2026-12-09",
+    "source": "https://magazine.rakuten.co.jp/biz/issue/B82F3311A8B75AE3CDF04C355EF6D4CA/",
+    "memo": "公式号別ページで12/7配信開始、2027/12/06 23:30終了を確認。配信版は谷まりあ表紙の通常版で、KEY TO LITの同僚企画は非掲載と公式に明記。特別版自体の配信を確認したものではない。"
   }
 ]
