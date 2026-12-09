@@ -327,13 +327,13 @@
     "title": "MEN’S NON-NO",
     "issue": "2027年1・2月合併号",
     "service": "rakuten",
-    "status": "unknown",
+    "status": "yes",
     "pages": "unknown",
     "paperDate": "2026-12-09",
-    "releaseDate": "",
-    "checkedAt": "2026-11-13",
-    "source": "https://magazine.rakuten.co.jp/issue/96F7CB0C7499EFE124446EEB4B07A756/",
-    "memo": "今号は未確認。過去号の配信日 2026-11-09 のみ確認"
+    "releaseDate": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "source": "https://magazine.rakuten.co.jp/issue/1570E7228A3F0295B66F41DF70C9DF76/",
+    "memo": "今号は未確認。過去号の配信日 2026-11-09 のみ確認 ／ 2026-12-10：今号の公式号別ページで12/9配信開始、2027/03/08 23:30終了を確認。紹介文にKEY TO LITの12ページ特集の記載あり。ただし実際の収録範囲は未確認。"
   },
   {
     "title": "anan",
@@ -692,5 +692,18 @@
     "checkedAt": "2026-12-09",
     "source": "https://magazine.rakuten.co.jp/issue/9C9AB564EF38306E398642DC7DC63FBD/",
     "memo": "楽天マガジンの公式号別ページで12/7配信開始、2027/03/06 23:30（日本時間）終了を確認。公式の電子版案内にKEY TO LITの表紙とグラビア＆インタビューの記載あり。実際の収録ページ範囲および紙版との同一性は未確認。"
+  },
+  {
+    "magazineId": "mensnonno-20270102",
+    "title": "MEN’S NON-NO",
+    "issue": "2027年1・2月合併号",
+    "status": "yes",
+    "pages": "unknown",
+    "paperDate": "2026-12-09",
+    "releaseDate": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "service": "dmag",
+    "source": "https://dmagazine.docomo.ne.jp/item/f929ce9eaab2c963f6e57cd6732ceba2125275b3347fe101f431412284f8779b/1000/",
+    "memo": "公式号別ページで12/9配信開始、2027/03/08終了を確認。紹介文にKEY TO LIT表紙の記載あり。公開目次に特集の明示なし、実際の収録は未確認のため非収録とは断定しない。"
   }
 ]
