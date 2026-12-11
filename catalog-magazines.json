@@ -1215,5 +1215,35 @@
     "source": null,
     "shop": null,
     "publicVisible": true
+  },
+  {
+    "id": "cancam-202702-special",
+    "name": "CanCam",
+    "issue": "2027年2月号",
+    "edition": "特別版",
+    "date": "2026-12-23",
+    "price": null,
+    "members": [
+      "岩﨑大昇",
+      "井上瑞稀",
+      "中村嶺亜",
+      "猪狩蒼弥"
+    ],
+    "cover": "front",
+    "types": [
+      "photo"
+    ],
+    "interviewStatus": "unknown",
+    "featureStatus": "confirmed",
+    "bonus": true,
+    "bonusText": "KEY TO LITつやつや両面ピンナップ（綴じ込み付録）。表：キューアグ♥キテる！ver.／裏：もしもし☎キテる？ver.",
+    "pages": 10,
+    "digital": "unknown",
+    "digitalNote": "電子版の配信・掲載ページ・付録収録は未確認",
+    "summary": "KEY TO LITがCanCam初表紙！10Pグラビアとつやつや両面ピンナップ付き。岩﨑大昇・井上瑞稀・中村嶺亜・猪狩蒼弥の4名が登場。",
+    "details": "2026年12月11日提供の告知画像に基づく登録。12月23日発売予定。特別版の情報。価格、通常版の掲載内容、インタビューの有無、電子版は未確認。",
+    "source": null,
+    "shop": null,
+    "publicVisible": true
   }
 ]
