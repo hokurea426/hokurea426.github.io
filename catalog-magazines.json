@@ -1245,5 +1245,34 @@
     "source": null,
     "shop": null,
     "publicVisible": true
+  },
+  {
+    "id": "shonen-sunday-20270405",
+    "name": "週刊少年サンデー",
+    "issue": "2027年4・5合併号",
+    "edition": "通常版",
+    "date": "2026-12-23",
+    "price": null,
+    "members": [
+      "中村嶺亜",
+      "岩﨑大昇"
+    ],
+    "cover": "front",
+    "types": [
+      "photo",
+      "interview"
+    ],
+    "interviewStatus": "confirmed",
+    "featureStatus": "confirmed",
+    "bonus": true,
+    "bonusText": "永久保存版の厚紙シート付録付き",
+    "pages": null,
+    "digital": "unknown",
+    "digitalNote": "電子版の配信・掲載ページ・付録収録は未確認",
+    "summary": "中村嶺亜×岩﨑大昇が表紙・巻頭グラビアに登場。デビュー記念のロングインタビューと厚紙シート付録付き。",
+    "details": "2026年12月14日23:28の告知画像に基づく登録。二人で過ごすプライベートのような時間をテーマとした企画。12月23日発売予定。価格・ページ数・電子版は未確認。",
+    "source": null,
+    "shop": null,
+    "publicVisible": true
   }
 ]
